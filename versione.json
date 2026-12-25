@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "1.4.39",
+  "versionCode": 132,
+  "versionName": "1.4.40",
   "data": "2026-12-25",
-  "note": "Ogni chiave di prova vale su un solo dispositivo.",
-  "note_en": "Each trial key works on one device only.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.39.apk"
+  "note": "Aree di sosta: tasto Google per cercare l'area.",
+  "note_en": "Camper stops: Google button to look up the area.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.40.apk"
 }
