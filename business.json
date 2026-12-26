@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "0.1.40",
+  "versionCode": 42,
+  "versionName": "0.1.41",
   "data": "2026-12-26",
-  "note": "In orizzontale l’icona della radio resta grande e ferma. Meteo centrato sull’anello.",
-  "note_en": "In landscape the radio icon stays large and still. Weather centred on the ring.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.40.apk"
+  "note": "Il logo della Home segue il tempo di adesso, non quello di tutta la giornata.",
+  "note_en": "The Home logo follows the current weather, not the whole day’s.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.41.apk"
 }
