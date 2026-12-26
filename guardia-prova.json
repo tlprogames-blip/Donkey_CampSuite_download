@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.7",
-  "data": "2026-12-23",
-  "note": "Versione di prova: D-Guard in italiano, inglese, tedesco e francese (lingua del telefono, altrimenti inglese). Il Diario resta in italiano. Funzionamento invariato.",
-  "note_en": "Test version: D-Guard in Italian, English, German and French (phone language, otherwise English). The log stays in Italian. Same behaviour.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.7.apk"
+  "versionCode": 41,
+  "versionName": "1.0.8",
+  "data": "2026-12-26",
+  "note": "Versione di prova: la Guardia risponde subito ai comandi anche da disinserita (il telefono non si addormenta più). Il Diario segna i ritardi di internet. Da disinserita consuma un po' di batteria in più.",
+  "note_en": "Test version: the Guard answers commands at once also when disarmed (the phone no longer falls asleep). The log shows internet delays. Uses a little more battery when disarmed.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.8.apk"
 }
