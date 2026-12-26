@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "1.4.57",
+  "versionCode": 150,
+  "versionName": "1.4.58",
   "data": "2026-12-26",
-  "note": "Impostazioni più snelle: si apre sempre dalla Home, tolti il menu «All'apertura mostra», la simulazione della velocità e le voci «Avanzate» del sensore.",
-  "note_en": "Shorter Settings: the app always opens on the Home page; start page menu, speed simulation and advanced sensor fields removed.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.57.apk"
+  "note": "Nello slide del logo c’è anche l’asino: con lui scelto, in orizzontale un tocco mostra il logo del mezzo a tutto schermo.",
+  "note_en": "The logo slide now has the donkey too: with it chosen, in landscape a tap shows your vehicle’s logo full screen.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.58.apk"
 }
