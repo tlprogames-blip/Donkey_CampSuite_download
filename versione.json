@@ -1,8 +1,8 @@
 {
-  "versionCode": 135,
-  "versionName": "1.4.43",
+  "versionCode": 136,
+  "versionName": "1.4.44",
   "data": "2026-12-26",
-  "note": "Home in verticale: scorri verso il basso per aprire le Impostazioni. L’icona della radio va da piccola a grande finché suona.",
-  "note_en": "Portrait Home: swipe down to open Settings. The radio icon grows and shrinks while it plays.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.43.apk"
+  "note": "Tendina delle Impostazioni: slide un po’ più lungo, e non parte dall’asino.",
+  "note_en": "Settings shade: slightly longer swipe, and it no longer starts from the donkey.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.44.apk"
 }
