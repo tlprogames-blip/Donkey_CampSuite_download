@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "1.4.56",
+  "versionCode": 149,
+  "versionName": "1.4.57",
   "data": "2026-12-26",
-  "note": "Blocco di velocità: la rotella apre le Impostazioni solo per un momento. Quando esci il blocco torna, a meno che tu non lo abbia spento lì.",
-  "note_en": "Speed lock: the gear opens Settings just for a moment. When you leave, the lock comes back unless you turned it off there.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.56.apk"
+  "note": "Impostazioni più snelle: si apre sempre dalla Home, tolti il menu «All'apertura mostra», la simulazione della velocità e le voci «Avanzate» del sensore.",
+  "note_en": "Shorter Settings: the app always opens on the Home page; start page menu, speed simulation and advanced sensor fields removed.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.57.apk"
 }
