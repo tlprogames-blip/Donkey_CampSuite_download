@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "1.4.47",
+  "versionCode": 140,
+  "versionName": "1.4.48",
   "data": "2026-12-26",
-  "note": "Tieni premuto lo scudo per inserire o disinserire l’antifurto. L’app ora si aggiorna da sola.",
-  "note_en": "Press and hold the shield to arm or disarm the alarm. The app now updates itself.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.47.apk"
+  "note": "L’app si aggiorna sempre da sola.",
+  "note_en": "The app always updates itself.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.48.apk"
 }
