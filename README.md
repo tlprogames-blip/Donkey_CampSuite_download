@@ -19,6 +19,7 @@ Dentro Donkey CampSuite: **Impostazioni › Aggiornamenti › Cerca aggiornament
 |---|---|---|
 | `versione.json` | Donkey CampSuite | ultima versione ufficiale |
 | `prova.json` | Donkey CampSuite | ultima versione di prova (solo con «Ricevi anche le versioni di prova») |
+| `business.json` | CampSuite Business | ultima versione |
 | `guardia.json` | D-Guard | ultima versione ufficiale |
 | `guardia-prova.json` | D-Guard | ultima versione di prova |
 
