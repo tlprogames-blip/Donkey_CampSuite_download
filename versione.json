@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "1.4.58",
+  "versionCode": 151,
+  "versionName": "1.4.59",
   "data": "2026-12-26",
-  "note": "Nello slide del logo c’è anche l’asino: con lui scelto, in orizzontale un tocco mostra il logo del mezzo a tutto schermo.",
-  "note_en": "The logo slide now has the donkey too: with it chosen, in landscape a tap shows your vehicle’s logo full screen.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.58.apk"
+  "note": "Logo a tutto schermo: con la radio accesa ci sono i suoi comandi a sinistra. Nello slide si vede il logo del mezzo.",
+  "note_en": "Full-screen logo: with the radio on, its controls are on the left. The slide now shows the vehicle logo.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.59.apk"
 }
