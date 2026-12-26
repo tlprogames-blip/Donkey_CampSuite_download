@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "1.4.45",
+  "versionCode": 138,
+  "versionName": "1.4.46",
   "data": "2026-12-26",
-  "note": "In fondo alle Impostazioni: tocca le freccette per richiuderle verso l’alto.",
-  "note_en": "At the bottom of Settings: tap the arrows to close them upwards.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.45.apk"
+  "note": "L’icona della radio resta sul bordo del logo finché suona, anche se hai scelto un’altra funzione.",
+  "note_en": "The radio icon stays on the logo edge while it plays, even with another function chosen.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.46.apk"
 }
