@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "1.4.46",
+  "versionCode": 139,
+  "versionName": "1.4.47",
   "data": "2026-12-26",
-  "note": "L’icona della radio resta sul bordo del logo finché suona, anche se hai scelto un’altra funzione.",
-  "note_en": "The radio icon stays on the logo edge while it plays, even with another function chosen.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.46.apk"
+  "note": "Tieni premuto lo scudo per inserire o disinserire l’antifurto. L’app ora si aggiorna da sola.",
+  "note_en": "Press and hold the shield to arm or disarm the alarm. The app now updates itself.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.47.apk"
 }
