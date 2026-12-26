@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.0.9",
+  "versionCode": 43,
+  "versionName": "1.0.10",
   "data": "2026-12-26",
-  "note": "Versione di prova: uno scambio dati ogni 25 secondi tiene sveglio il router; il telefono non si addormenta più da disinserita. Il Diario dice se si è fermato il telefono o internet.",
-  "note_en": "Test version: a small data exchange every 25 seconds keeps the router awake; the phone no longer falls asleep when disarmed. The log tells whether the phone or the internet stopped.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.9.apk"
+  "note": "Versione di prova: resta lo scambio dati che tiene sveglio il router; da disinserita il telefono torna a dormire, per consumare meno batteria.",
+  "note_en": "Test version: the data exchange that keeps the router awake stays; when disarmed the phone sleeps again, to use less battery.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.10.apk"
 }
