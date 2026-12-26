@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.8",
+  "versionCode": 42,
+  "versionName": "1.0.9",
   "data": "2026-12-26",
-  "note": "Versione di prova: la Guardia risponde subito ai comandi anche da disinserita (il telefono non si addormenta più). Il Diario segna i ritardi di internet. Da disinserita consuma un po' di batteria in più.",
-  "note_en": "Test version: the Guard answers commands at once also when disarmed (the phone no longer falls asleep). The log shows internet delays. Uses a little more battery when disarmed.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.8.apk"
+  "note": "Versione di prova: uno scambio dati ogni 25 secondi tiene sveglio il router; il telefono non si addormenta più da disinserita. Il Diario dice se si è fermato il telefono o internet.",
+  "note_en": "Test version: a small data exchange every 25 seconds keeps the router awake; the phone no longer falls asleep when disarmed. The log tells whether the phone or the internet stopped.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.9.apk"
 }
