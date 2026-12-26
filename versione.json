@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "1.4.48",
+  "versionCode": 141,
+  "versionName": "1.4.49",
   "data": "2026-12-26",
-  "note": "L’app si aggiorna sempre da sola.",
-  "note_en": "The app always updates itself.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.48.apk"
+  "note": "In orizzontale l’icona della radio resta grande e ferma. Meteo centrato sull’anello.",
+  "note_en": "In landscape the radio icon stays large and still. Weather centred on the ring.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.49.apk"
 }
