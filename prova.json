@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "1.4.42",
+  "versionCode": 135,
+  "versionName": "1.4.43",
   "data": "2026-12-26",
-  "note": "Meteo: tocca una giornata per vedere le previsioni ora per ora.",
-  "note_en": "Weather: tap a day to see the hour-by-hour forecast.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.42.apk"
+  "note": "Home in verticale: scorri verso il basso per aprire le Impostazioni. L’icona della radio va da piccola a grande finché suona.",
+  "note_en": "Portrait Home: swipe down to open Settings. The radio icon grows and shrinks while it plays.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.43.apk"
 }
