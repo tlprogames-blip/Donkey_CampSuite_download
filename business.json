@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "0.1.49",
+  "versionCode": 51,
+  "versionName": "0.1.50",
   "data": "2026-12-26",
-  "note": "Logo a tutto schermo: con la radio accesa ci sono i suoi comandi a sinistra. Nello slide si vede il logo del mezzo.",
-  "note_en": "Full-screen logo: with the radio on, its controls are on the left. The slide now shows the vehicle logo.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.49.apk"
+  "note": "Il telefono è un’icona sul bordo del logo; toccando l’asino in orizzontale si apre il logo del mezzo. Nello slide torna anche l’asino.",
+  "note_en": "The phone is now an icon on the edge of the logo; tapping the donkey in landscape opens the vehicle logo. The donkey is back in the slide too.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.50.apk"
 }
