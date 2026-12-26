@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "1.4.40",
-  "data": "2026-12-25",
-  "note": "Aree di sosta: tasto Google per cercare l'area.",
-  "note_en": "Camper stops: Google button to look up the area.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.40.apk"
+  "versionCode": 133,
+  "versionName": "1.4.41",
+  "data": "2026-12-26",
+  "note": "Meteo: adesso e i prossimi 4 giorni, dove sei o in un altro posto. L’icona è in alto sul logo.",
+  "note_en": "Weather: now and the next 4 days, where you are or in another place. The icon is at the top of the logo.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.41.apk"
 }
