@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "1.4.61",
+  "versionCode": 154,
+  "versionName": "1.4.62",
   "data": "2026-12-26",
-  "note": "Il menu nascosto torna all’asino dopo 3 secondi invece di 4.",
-  "note_en": "The hidden menu goes back to the donkey after 3 seconds instead of 4.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.61.apk"
+  "note": "Logo a tutto schermo: con uno slide a sinistra la radio sparisce, con uno a destra torna. Si chiude solo toccando a destra della radio.",
+  "note_en": "Full-screen logo: swipe left to hide the radio, right to bring it back. It closes only when you tap to the right of the radio.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.62.apk"
 }
