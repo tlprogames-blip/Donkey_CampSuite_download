@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "0.1.42",
+  "versionCode": 45,
+  "versionName": "0.1.44",
   "data": "2026-12-26",
-  "note": "Le scritte non si selezionano più per sbaglio; il manuale si può ancora copiare.",
-  "note_en": "Labels can no longer be selected by accident; the manual can still be copied.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.42.apk"
+  "note": "Sopra i 40 km/h si blocca tutta l'app: restano la rotella, i pericoli di gomme e batterie, gli avvisi di autovelox, tutor e incidenti e, in orizzontale, la radio.",
+  "note_en": "Above 40 km/h the whole app locks: only the gear, tyre and battery danger alerts, speed camera, average-speed and accident alerts and, in landscape, the radio remain.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.44.apk"
 }
