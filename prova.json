@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "1.4.60",
+  "versionCode": 153,
+  "versionName": "1.4.61",
   "data": "2026-12-26",
-  "note": "Il telefono è un’icona sul bordo del logo; toccando l’asino in orizzontale si apre il logo del mezzo. Nello slide torna anche l’asino.",
-  "note_en": "The phone is now an icon on the edge of the logo; tapping the donkey in landscape opens the vehicle logo. The donkey is back in the slide too.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.60.apk"
+  "note": "Il menu nascosto torna all’asino dopo 3 secondi invece di 4.",
+  "note_en": "The hidden menu goes back to the donkey after 3 seconds instead of 4.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.61.apk"
 }
