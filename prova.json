@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
-  "versionName": "1.4.50",
+  "versionCode": 143,
+  "versionName": "1.4.51",
   "data": "2026-12-26",
-  "note": "Il logo della Home segue il tempo di adesso, non quello di tutta la giornata.",
-  "note_en": "The Home logo follows the current weather, not the whole day’s.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.50.apk"
+  "note": "Le scritte non si selezionano più per sbaglio; il manuale si può ancora copiare.",
+  "note_en": "Labels can no longer be selected by accident; the manual can still be copied.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.51.apk"
 }
