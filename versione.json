@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "1.4.64",
+  "versionCode": 157,
+  "versionName": "1.4.65",
   "data": "2026-12-27",
-  "note": "App più leggera e avvio più rapido con la grafica di prima. In Impostazioni l'interruttore «Massime prestazioni grafiche»: spento, le luci restano ferme e spariscono le ombre.",
-  "note_en": "Lighter app and faster start with the same graphics. New switch «Maximum graphics» in Settings: off, the lights stay still and the shadows disappear.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.64.apk"
+  "note": "Quello che è coperto da un'altra schermata non si anima più, così l'app resta più svelta. L'icona della radio torna a pulsare anche in orizzontale.",
+  "note_en": "Whatever is covered by another screen no longer animates, so the app stays faster. The radio icon pulses again in landscape too.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.65.apk"
 }
