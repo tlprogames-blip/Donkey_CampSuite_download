@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.1.53",
+  "versionCode": 55,
+  "versionName": "0.1.54",
   "data": "2026-12-27",
-  "note": "Antifurto: ogni comando sveglia subito la Guardia con una notifica, anche se il suo telefono dorme. Serve la D-Guard nuova.",
-  "note_en": "Alarm: every command wakes the Guard at once with a notification, even if its phone sleeps. Needs the new D-Guard.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.53.apk"
+  "note": "App più leggera e avvio più rapido con la grafica di prima. In Impostazioni l'interruttore «Massime prestazioni grafiche»: spento, le luci restano ferme e spariscono le ombre.",
+  "note_en": "Lighter app and faster start with the same graphics. New switch «Maximum graphics» in Settings: off, the lights stay still and the shadows disappear.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.54.apk"
 }
