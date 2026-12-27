@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.10",
-  "data": "2026-12-26",
-  "note": "Versione di prova: resta lo scambio dati che tiene sveglio il router; da disinserita il telefono torna a dormire, per consumare meno batteria.",
-  "note_en": "Test version: the data exchange that keeps the router awake stays; when disarmed the phone sleeps again, to use less battery.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.10.apk"
+  "versionCode": 44,
+  "versionName": "1.0.11",
+  "data": "2026-12-27",
+  "note": "Versione di prova: riparte da sola dopo un riavvio anche prima del PIN; con CampSuite 1.4.63 ogni comando la sveglia subito con una notifica, anche se il telefono dorme.",
+  "note_en": "Test version: starts by itself after a reboot even before the PIN; with CampSuite 1.4.63 every command wakes it at once with a notification, even if the phone sleeps.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.11.apk"
 }
