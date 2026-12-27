@@ -1,8 +1,8 @@
 {
-  "versionCode": 154,
-  "versionName": "1.4.62",
-  "data": "2026-12-26",
-  "note": "Logo a tutto schermo: con uno slide a sinistra la radio sparisce, con uno a destra torna. Si chiude solo toccando a destra della radio.",
-  "note_en": "Full-screen logo: swipe left to hide the radio, right to bring it back. It closes only when you tap to the right of the radio.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.62.apk"
+  "versionCode": 155,
+  "versionName": "1.4.63",
+  "data": "2026-12-27",
+  "note": "Antifurto: ogni comando sveglia subito la Guardia con una notifica, anche se il suo telefono dorme. Serve la D-Guard nuova.",
+  "note_en": "Alarm: every command wakes the Guard at once with a notification, even if its phone sleeps. Needs the new D-Guard.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.63.apk"
 }
