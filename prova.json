@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "1.4.66",
+  "versionCode": 159,
+  "versionName": "1.4.67",
   "data": "2026-12-28",
-  "note": "Slide solo tra le 6 pagine (antifurto solo dallo scudo). Con le frecce della radio il logo scorre nel cerchio. Sensore della livella: collegamento più ordinato e avviso chiaro se non si trova.",
-  "note_en": "Swipe only between the 6 pages (anti-theft only from the shield). The radio arrows slide the station logo into the circle. Level sensor: tidier connection and a clear message when it is not found.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.66.apk"
+  "note": "Radio: le emittenti italiane più ascoltate senza logo hanno un'icona con il nome nei loro colori.",
+  "note_en": "Radio: the most popular Italian stations without a logo now have an icon with their name in their colours.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.67.apk"
 }
