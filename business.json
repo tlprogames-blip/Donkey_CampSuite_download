@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.1.57",
+  "versionCode": 59,
+  "versionName": "0.1.58",
   "data": "2026-12-28",
-  "note": "Radio: le emittenti italiane più ascoltate senza logo hanno un'icona con il nome nei loro colori.",
-  "note_en": "Radio: the most popular Italian stations without a logo now have an icon with their name in their colours.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.57.apk"
+  "note": "Radio: il logo scorre di lato anche in orizzontale; nella pagina della radio c'è la lettera se il logo manca.",
+  "note_en": "Radio: the logo slides sideways in landscape too; the radio page shows the letter when there is no logo.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.58.apk"
 }
