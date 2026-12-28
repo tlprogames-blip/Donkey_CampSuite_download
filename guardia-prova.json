@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.11",
-  "data": "2026-12-27",
-  "note": "Versione di prova: riparte da sola dopo un riavvio anche prima del PIN; con CampSuite 1.4.63 ogni comando la sveglia subito con una notifica, anche se il telefono dorme.",
-  "note_en": "Test version: starts by itself after a reboot even before the PIN; with CampSuite 1.4.63 every command wakes it at once with a notification, even if the phone sleeps.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.11.apk"
+  "versionCode": 45,
+  "versionName": "1.0.12",
+  "data": "2026-12-28",
+  "note": "Icona nuova e copertina a mosaico: per il PIN tocca 5 volte il centro dello schermo. All'accensione la notifica che sveglia si prepara appena torna il Wi-Fi.",
+  "note_en": "New icon and mosaic cover: tap the centre of the screen 5 times for the PIN. At power-on the wake-up notification is set up as soon as Wi-Fi is back.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.12.apk"
 }
