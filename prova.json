@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "1.4.65",
-  "data": "2026-12-27",
-  "note": "Quello che è coperto da un'altra schermata non si anima più, così l'app resta più svelta. L'icona della radio torna a pulsare anche in orizzontale.",
-  "note_en": "Whatever is covered by another screen no longer animates, so the app stays faster. The radio icon pulses again in landscape too.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.65.apk"
+  "versionCode": 158,
+  "versionName": "1.4.66",
+  "data": "2026-12-28",
+  "note": "Slide solo tra le 6 pagine (antifurto solo dallo scudo). Con le frecce della radio il logo scorre nel cerchio. Sensore della livella: collegamento più ordinato e avviso chiaro se non si trova.",
+  "note_en": "Swipe only between the 6 pages (anti-theft only from the shield). The radio arrows slide the station logo into the circle. Level sensor: tidier connection and a clear message when it is not found.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.66.apk"
 }
