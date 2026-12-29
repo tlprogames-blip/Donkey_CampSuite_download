@@ -1,8 +1,8 @@
 {
-  "versionCode": 160,
-  "versionName": "1.4.68",
-  "data": "2026-12-28",
-  "note": "Radio: il logo scorre di lato anche in orizzontale; nella pagina della radio c'è la lettera se il logo manca.",
-  "note_en": "Radio: the logo slides sideways in landscape too; the radio page shows the letter when there is no logo.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.68.apk"
+  "versionCode": 161,
+  "versionName": "1.4.69",
+  "data": "2026-12-29",
+  "note": "Quando rallenti dopo il blocco si apre il Quadro. Tolto il Riquadro intelligente. Sensore della livella più rapido a svegliarsi; tocca la sua batteria per vedere percentuale e volt. Icona per Lo Zoo di 105.",
+  "note_en": "After the driving lock the Dashboard opens. Smart page removed. The level sensor wakes up faster; tap its battery to see percent and volts. Icon for Lo Zoo di 105.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.69.apk"
 }
