@@ -1,8 +1,8 @@
 {
-  "versionCode": 163,
-  "versionName": "1.4.71",
+  "versionCode": 164,
+  "versionName": "1.4.72",
   "data": "2026-12-29",
-  "note": "Tocca la data sulla Home: lista di partenza e diario delle scadenze. Tocca la montagna: diagramma delle altezze delle ultime 4 ore. I km ora contano con qualunque pagina aperta.",
-  "note_en": "Tap the date on the Home: departure list and deadline logbook. Tap the mountain: altitude chart of the last 4 hours. Kilometres now count with any page open.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.71.apk"
+  "note": "Corretto: con i menu nascosti la data e la montagna sparivano dalla barra in alto della Home. Tocca la data: lista di partenza e diario. Tocca la montagna: altezze delle ultime 4 ore.",
+  "note_en": "Fixed: with hidden menus on, the date and the mountain vanished from the Home top bar. Tap the date: departure list and logbook. Tap the mountain: altitudes of the last 4 hours.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.72.apk"
 }
