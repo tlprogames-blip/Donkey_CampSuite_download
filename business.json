@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.1.64",
+  "versionCode": 66,
+  "versionName": "0.1.65",
   "data": "2026-12-29",
-  "note": "Tocca l'orologio della Home: timer e sveglie, che suonano qui o sulla D-Guard (serve D-Guard nuova).",
-  "note_en": "Tap the clock on the Home: timers and alarms, ringing here or on D-Guard (needs the new D-Guard).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.64.apk"
+  "note": "Tocca l'orologio della Home: timer e sveglie, che suonano qui, sulla D-Guard o su tutti e due (serve D-Guard nuova).",
+  "note_en": "Tap the clock on the Home: timers and alarms, ringing here, on D-Guard or on both (needs the new D-Guard).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.65.apk"
 }
