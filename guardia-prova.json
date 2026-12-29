@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.12",
-  "data": "2026-12-28",
-  "note": "Icona nuova e copertina a mosaico: per il PIN tocca 5 volte il centro dello schermo. All'accensione la notifica che sveglia si prepara appena torna il Wi-Fi.",
-  "note_en": "New icon and mosaic cover: tap the centre of the screen 5 times for the PIN. At power-on the wake-up notification is set up as soon as Wi-Fi is back.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.12.apk"
+  "versionCode": 46,
+  "versionName": "1.0.13",
+  "data": "2026-12-29",
+  "note": "Timer e sveglie da CampSuite 1.4.74: la D-Guard li salva e li suona, solo da disinserita.",
+  "note_en": "Timers and alarms from CampSuite 1.4.74: D-Guard stores them and rings, only when disarmed.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.13.apk"
 }
