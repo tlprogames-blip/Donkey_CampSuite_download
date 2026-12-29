@@ -1,8 +1,8 @@
 {
-  "versionCode": 165,
-  "versionName": "1.4.73",
+  "versionCode": 166,
+  "versionName": "1.4.74",
   "data": "2026-12-29",
-  "note": "Pagina dell'antifurto: pulsante «Apri Trova Hub» per i tag Android.",
-  "note_en": "Anti-theft page: new «Open Find Hub» button for Android tags.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.73.apk"
+  "note": "Tocca l'orologio della Home: timer e sveglie, che suonano qui o sulla D-Guard (serve D-Guard nuova).",
+  "note_en": "Tap the clock on the Home: timers and alarms, ringing here or on D-Guard (needs the new D-Guard).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.74.apk"
 }
