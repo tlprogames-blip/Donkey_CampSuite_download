@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.1.59",
+  "versionCode": 61,
+  "versionName": "0.1.60",
   "data": "2026-12-29",
-  "note": "Quando rallenti dopo il blocco si apre il Quadro. Tolto il Riquadro intelligente. Sensore della livella più rapido a svegliarsi; tocca la sua batteria per vedere percentuale e volt. Icona per Lo Zoo di 105.",
-  "note_en": "After the driving lock the Dashboard opens. Smart page removed. The level sensor wakes up faster; tap its battery to see percent and volts. Icon for Lo Zoo di 105.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.59.apk"
+  "note": "Due tocchi veloci sull'asino suonano sempre il clacson. Con i pulsanti visibili, tieni premuto l'asino per scegliere fra logo del mezzo e clacson.",
+  "note_en": "Two quick taps on the donkey always sound the horn. With the buttons visible, hold the donkey to choose between vehicle logo and horn.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.60.apk"
 }
