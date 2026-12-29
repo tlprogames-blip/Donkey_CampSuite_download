@@ -1,8 +1,8 @@
 {
-  "versionCode": 164,
-  "versionName": "1.4.72",
+  "versionCode": 165,
+  "versionName": "1.4.73",
   "data": "2026-12-29",
-  "note": "Corretto: con i menu nascosti la data e la montagna sparivano dalla barra in alto della Home. Tocca la data: lista di partenza e diario. Tocca la montagna: altezze delle ultime 4 ore.",
-  "note_en": "Fixed: with hidden menus on, the date and the mountain vanished from the Home top bar. Tap the date: departure list and logbook. Tap the mountain: altitudes of the last 4 hours.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.72.apk"
+  "note": "Pagina dell'antifurto: pulsante «Apri Trova Hub» per i tag Android.",
+  "note_en": "Anti-theft page: new «Open Find Hub» button for Android tags.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.73.apk"
 }
