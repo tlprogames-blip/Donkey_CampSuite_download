@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.0.18",
+  "versionCode": 52,
+  "versionName": "1.0.19",
   "data": "2026-12-30",
-  "note": "Freeze estremo: se al controllo di ogni ora Ciuchino è a più di 100 metri dal parcheggio parte l'allarme e il freeze si toglie da solo. L'antifurto deve essere inserito.",
-  "note_en": "Extreme freeze: if at the hourly check the camper is more than 100 metres from its parking spot, the alarm goes off and the freeze ends by itself. The alarm must be armed.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.18.apk"
+  "note": "Freeze: al risveglio il Wi-Fi si ricollega anche se il telefono era in sonno profondo (serve il root). Se il contatto manca, riprova dopo 12 minuti.",
+  "note_en": "Freeze: on wake-up the Wi-Fi reconnects even if the phone was in deep sleep (needs root). If a contact is missed, it tries again after 12 minutes.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.19.apk"
 }
