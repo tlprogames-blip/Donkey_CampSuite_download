@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "1.4.80",
+  "versionCode": 173,
+  "versionName": "1.4.81",
   "data": "2026-12-30",
-  "note": "Batterie: nuovo «Storico» della scarica (24 ore, 7 e 30 giorni) per motore e servizi; l'app chiede al BK300 anche quello che ha registrato da solo. Il tasto spegni schermo copre di nero anche la barra dell'Ottocast (serve il permesso «Mostra sopra altre app»).",
-  "note_en": "Batteries: new discharge History (24 hours, 7 and 30 days) for engine and services; the app also asks the BK300 for its own recordings. The screen-off button now also covers the Ottocast bar in black (needs the «Display over other apps» permission).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.80.apk"
+  "note": "Batterie: ad app chiusa registra il sensore BK300 (volt ogni 10 minuti) e l'app scarica i dati nello Storico quando riapri la pagina Batterie vicino al camper.",
+  "note_en": "Batteries: with the app closed the BK300 sensor records (volts every 10 minutes) and the app downloads the data into the History when you reopen the Batteries page near the camper.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.81.apk"
 }
