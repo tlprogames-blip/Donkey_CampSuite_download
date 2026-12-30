@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.14",
+  "versionCode": 48,
+  "versionName": "1.0.15",
   "data": "2026-12-30",
-  "note": "Carica tra il 40% e il 70% con un interruttore Shelly (Impostazioni, Carica della Guardia) e avviso di batteria calda.",
-  "note_en": "Charging between 40% and 70% with a Shelly switch (Settings, Guard phone charging) and hot battery alert.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.14.apk"
+  "note": "Limite di carica al 70% direttamente nel telefono, se ha il root (Carica della Guardia).",
+  "note_en": "Charge limit at 70% directly in the phone, if rooted (Guard phone charging).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.15.apk"
 }
