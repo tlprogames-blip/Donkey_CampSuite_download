@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.15",
+  "versionCode": 49,
+  "versionName": "1.0.16",
   "data": "2026-12-30",
-  "note": "Limite di carica al 70% direttamente nel telefono, se ha il root (Carica della Guardia).",
-  "note_en": "Charge limit at 70% directly in the phone, if rooted (Guard phone charging).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.15.apk"
+  "note": "Dopo «Addormentati» la Guardia resta sempre sveglia con Wi-Fi e Bluetooth accesi, anche se non trova subito la rete. Se il Wi-Fi non si ricollega, lo spegne e lo riaccende da sola.",
+  "note_en": "After a requested sleep the guard always stays awake with Wi-Fi and Bluetooth on, even if it finds no network at once. If the Wi-Fi does not reconnect, it turns it off and on by itself.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.16.apk"
 }
