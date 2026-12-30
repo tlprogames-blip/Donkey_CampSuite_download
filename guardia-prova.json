@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "1.0.16",
+  "versionCode": 50,
+  "versionName": "1.0.17",
   "data": "2026-12-30",
-  "note": "Dopo «Addormentati» la Guardia resta sempre sveglia con Wi-Fi e Bluetooth accesi, anche se non trova subito la rete. Se il Wi-Fi non si ricollega, lo spegne e lo riaccende da sola.",
-  "note_en": "After a requested sleep the guard always stays awake with Wi-Fi and Bluetooth on, even if it finds no network at once. If the Wi-Fi does not reconnect, it turns it off and on by itself.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.16.apk"
+  "note": "Anti-jammer: si rifà viva ogni 30 minuti e resta in rete il meno possibile. Nuovo «Freeze estremo» comandato da CampSuite: dorme per durare più giorni e ogni ora manda la posizione.",
+  "note_en": "Anti-jammer: it checks in every 30 minutes and stays online as briefly as possible. New «Extreme freeze» from CampSuite: it sleeps to last for days and sends its position every hour.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.17.apk"
 }

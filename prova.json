@@ -1,8 +1,8 @@
 {
-  "versionCode": 176,
-  "versionName": "1.4.84",
+  "versionCode": 177,
+  "versionName": "1.4.85",
   "data": "2026-12-30",
-  "note": "Batterie: sopra i 20 km/h l'app controlla che la batteria motore stia caricando; se no avvisa «L'alternatore non carica».",
-  "note_en": "Batteries: above 20 km/h the app checks that the engine battery is charging; if not, it warns «Alternator not charging».",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.84.apk"
+  "note": "Pagina D-Guard: «Freeze estremo» per far durare la Guardia più giorni dopo un furto, e l'ora del prossimo contatto. Serve la D-Guard 1.0.17.",
+  "note_en": "D-Guard page: «Extreme freeze» makes the Guard last for days after a theft, and shows the time of the next contact. Needs D-Guard 1.0.17.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.85.apk"
 }
