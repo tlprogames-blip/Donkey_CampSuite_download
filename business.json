@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "0.1.72",
+  "versionCode": 74,
+  "versionName": "0.1.73",
   "data": "2026-12-30",
-  "note": "Storico batterie: consumo stimato della batteria servizi al piombo (Ah e ampere medi) senza shunt. Scrivi la capacità in Impostazioni › Batterie sensori.",
-  "note_en": "Battery history: estimated consumption of a lead-acid service battery (Ah and average amps) without a shunt. Enter the capacity in Settings › Battery sensors.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.72.apk"
+  "note": "Batterie: capacità in Ah e consumo stimato anche per la batteria motore (Impostazioni › Batterie sensori). Le scariche nello Storico sono calcolate meglio.",
+  "note_en": "Batteries: capacity in Ah and estimated consumption for the engine battery too (Settings › Battery sensors). Discharges in the History are worked out better.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.73.apk"
 }
