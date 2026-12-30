@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "1.4.85",
+  "versionCode": 178,
+  "versionName": "1.4.86",
   "data": "2026-12-30",
-  "note": "Pagina D-Guard: «Freeze estremo» per far durare la Guardia più giorni dopo un furto, e l'ora del prossimo contatto. Serve la D-Guard 1.0.17.",
-  "note_en": "D-Guard page: «Extreme freeze» makes the Guard last for days after a theft, and shows the time of the next contact. Needs D-Guard 1.0.17.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.85.apk"
+  "note": "Home, scudetto della Guardia: color ghiaccio con il fiocco di neve in freeze, giallo che lampeggia in anti-jammer. Ogni 5 secondi mostra i minuti al risveglio.",
+  "note_en": "Home, Guard shield: ice-coloured with a snowflake in freeze, blinking yellow in anti-jamming mode. Every 5 seconds it shows the minutes to the next wake-up.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.86.apk"
 }
