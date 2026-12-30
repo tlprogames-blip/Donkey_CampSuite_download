@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "0.1.73",
+  "versionCode": 75,
+  "versionName": "0.1.74",
   "data": "2026-12-30",
-  "note": "Batterie: capacità in Ah e consumo stimato anche per la batteria motore (Impostazioni › Batterie sensori). Le scariche nello Storico sono calcolate meglio.",
-  "note_en": "Batteries: capacity in Ah and estimated consumption for the engine battery too (Settings › Battery sensors). Discharges in the History are worked out better.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.73.apk"
+  "note": "Batterie: sopra i 20 km/h l'app controlla che la batteria motore stia caricando; se no avvisa «L'alternatore non carica».",
+  "note_en": "Batteries: above 20 km/h the app checks that the engine battery is charging; if not, it warns «Alternator not charging».",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.74.apk"
 }
