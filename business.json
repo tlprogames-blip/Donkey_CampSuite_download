@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.1.66",
+  "versionCode": 68,
+  "versionName": "0.1.67",
   "data": "2026-12-30",
-  "note": "Sul logo del mezzo a tutto schermo c'è un tasto rosso in basso a destra: schermo nero, ma l'app continua a girare (chilometri, sensori, radio, allarmi). Si riaccende con un tocco.",
-  "note_en": "On the full-screen vehicle logo there is a red button at the bottom right: black screen, but the app keeps running (kilometres, sensors, radio, alarms). Tap to turn it back on.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.66.apk"
+  "note": "La pagina Batterie legge i sensori BK300 veri: «Abbina i sensori», volt e temperatura dal vivo, grafico delle 24 ore.",
+  "note_en": "The Batteries page now reads real BK300 sensors: “Pair the sensors”, live volts and temperature, 24-hour chart.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.67.apk"
 }
