@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "1.4.77",
+  "versionCode": 170,
+  "versionName": "1.4.78",
   "data": "2026-12-30",
-  "note": "La pagina Batterie legge i sensori BK300 veri: «Abbina i sensori», volt e temperatura dal vivo, grafico delle 24 ore.",
-  "note_en": "The Batteries page now reads real BK300 sensors: “Pair the sensors”, live volts and temperature, 24-hour chart.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.77.apk"
+  "note": "Batterie BK300: corretta la lettura dei volt (il sensore si collegava ma il canale dati non si trovava).",
+  "note_en": "BK300 batteries: fixed reading the volts (the sensor connected but its data channel was not found).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.78.apk"
 }
