@@ -1,8 +1,8 @@
 {
-  "versionCode": 167,
-  "versionName": "1.4.75",
-  "data": "2026-12-29",
-  "note": "Tocca l'orologio della Home: timer e sveglie, che suonano qui, sulla D-Guard o su tutti e due (serve D-Guard nuova).",
-  "note_en": "Tap the clock on the Home: timers and alarms, ringing here, on D-Guard or on both (needs the new D-Guard).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.75.apk"
+  "versionCode": 168,
+  "versionName": "1.4.76",
+  "data": "2026-12-30",
+  "note": "Sul logo del mezzo a tutto schermo c'è un tasto rosso in basso a destra: schermo nero, ma l'app continua a girare (chilometri, sensori, radio, allarmi). Si riaccende con un tocco.",
+  "note_en": "On the full-screen vehicle logo there is a red button at the bottom right: black screen, but the app keeps running (kilometres, sensors, radio, alarms). Tap to turn it back on.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.76.apk"
 }
