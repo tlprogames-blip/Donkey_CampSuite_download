@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.17",
+  "versionCode": 51,
+  "versionName": "1.0.18",
   "data": "2026-12-30",
-  "note": "Anti-jammer: si rifà viva ogni 30 minuti e resta in rete il meno possibile. Nuovo «Freeze estremo» comandato da CampSuite: dorme per durare più giorni e ogni ora manda la posizione.",
-  "note_en": "Anti-jammer: it checks in every 30 minutes and stays online as briefly as possible. New «Extreme freeze» from CampSuite: it sleeps to last for days and sends its position every hour.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.17.apk"
+  "note": "Freeze estremo: se al controllo di ogni ora Ciuchino è a più di 100 metri dal parcheggio parte l'allarme e il freeze si toglie da solo. L'antifurto deve essere inserito.",
+  "note_en": "Extreme freeze: if at the hourly check the camper is more than 100 metres from its parking spot, the alarm goes off and the freeze ends by itself. The alarm must be armed.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.18.apk"
 }
