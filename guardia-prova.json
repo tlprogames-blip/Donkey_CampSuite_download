@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.13",
-  "data": "2026-12-29",
-  "note": "Timer e sveglie da CampSuite 1.4.74: la D-Guard li salva e li suona, solo da disinserita.",
-  "note_en": "Timers and alarms from CampSuite 1.4.74: D-Guard stores them and rings, only when disarmed.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.13.apk"
+  "versionCode": 47,
+  "versionName": "1.0.14",
+  "data": "2026-12-30",
+  "note": "Carica tra il 40% e il 70% con un interruttore Shelly (Impostazioni, Carica della Guardia) e avviso di batteria calda.",
+  "note_en": "Charging between 40% and 70% with a Shelly switch (Settings, Guard phone charging) and hot battery alert.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.14.apk"
 }
