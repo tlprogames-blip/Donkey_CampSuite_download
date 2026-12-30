@@ -1,8 +1,8 @@
 {
-  "versionCode": 173,
-  "versionName": "1.4.81",
+  "versionCode": 174,
+  "versionName": "1.4.82",
   "data": "2026-12-30",
-  "note": "Batterie: ad app chiusa registra il sensore BK300 (volt ogni 10 minuti) e l'app scarica i dati nello Storico quando riapri la pagina Batterie vicino al camper.",
-  "note_en": "Batteries: with the app closed the BK300 sensor records (volts every 10 minutes) and the app downloads the data into the History when you reopen the Batteries page near the camper.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.81.apk"
+  "note": "Storico batterie: consumo stimato della batteria servizi al piombo (Ah e ampere medi) senza shunt. Scrivi la capacità in Impostazioni › Batterie sensori.",
+  "note_en": "Battery history: estimated consumption of a lead-acid service battery (Ah and average amps) without a shunt. Enter the capacity in Settings › Battery sensors.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.82.apk"
 }
