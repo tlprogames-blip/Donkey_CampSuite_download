@@ -1,8 +1,8 @@
 {
-  "versionCode": 178,
-  "versionName": "1.4.86",
-  "data": "2026-12-30",
-  "note": "Home, scudetto della Guardia: color ghiaccio con il fiocco di neve in freeze, giallo che lampeggia in anti-jammer. Ogni 5 secondi mostra i minuti al risveglio.",
-  "note_en": "Home, Guard shield: ice-coloured with a snowflake in freeze, blinking yellow in anti-jamming mode. Every 5 seconds it shows the minutes to the next wake-up.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.86.apk"
+  "versionCode": 179,
+  "versionName": "1.4.87",
+  "data": "2026-12-31",
+  "note": "La sirena parte solo con un allarme vero, non quando si toglie il freeze. «Spegni la sirena» ora spegne tutto, anche dalla notifica o con i tasti del volume.",
+  "note_en": "The siren only starts with a real alarm, not when the freeze ends. «Turn off the siren» now stops everything, also from the notification or with the volume keys.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.87.apk"
 }

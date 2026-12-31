@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0.19",
-  "data": "2026-12-30",
-  "note": "Freeze: al risveglio il Wi-Fi si ricollega anche se il telefono era in sonno profondo (serve il root). Se il contatto manca, riprova dopo 12 minuti.",
-  "note_en": "Freeze: on wake-up the Wi-Fi reconnects even if the phone was in deep sleep (needs root). If a contact is missed, it tries again after 12 minutes.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.19.apk"
+  "versionCode": 53,
+  "versionName": "1.0.20",
+  "data": "2026-12-31",
+  "note": "Tolto il freeze manda un avviso normale («La Guardia è sveglia») e non fa più partire la sirena sul cellulare.",
+  "note_en": "When the freeze ends it sends a normal notice («The Guard is awake») and no longer sets off the siren on your phone.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.20.apk"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "0.1.74",
-  "data": "2026-12-30",
-  "note": "Batterie: sopra i 20 km/h l'app controlla che la batteria motore stia caricando; se no avvisa «L'alternatore non carica».",
-  "note_en": "Batteries: above 20 km/h the app checks that the engine battery is charging; if not, it warns «Alternator not charging».",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.74.apk"
+  "versionCode": 76,
+  "versionName": "0.1.75",
+  "data": "2026-12-31",
+  "note": "La sirena parte solo con un allarme vero. «Spegni la sirena» ora spegne tutto, anche dalla notifica o con i tasti del volume.",
+  "note_en": "The siren only starts with a real alarm. «Turn off the siren» now stops everything, also from the notification or with the volume keys.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.75.apk"
 }
