@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "1.4.91",
+  "versionCode": 184,
+  "versionName": "1.4.92",
   "data": "2026-12-31",
-  "note": "La Guardia legge le batterie: tasto «Leggi dalla Guardia» nella pagina Batterie e, solo se si è inserita da sola, una lettura ogni 6 ore. Serve D-Guard 1.0.21.",
-  "note_en": "The Guard reads the batteries: «Read from the Guard» button on the Batteries page and, only when it armed itself, one reading every 6 hours. Needs D-Guard 1.0.21.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.91.apk"
+  "note": "«Abbina i sensori» di batterie e gomme si trova ora nelle Impostazioni, nel pannello di ciascuno.",
+  "note_en": "“Pair the sensors” for batteries and tyres is now in Settings, in each one's panel.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.92.apk"
 }

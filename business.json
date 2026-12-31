@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "0.1.79",
+  "versionCode": 81,
+  "versionName": "0.1.80",
   "data": "2026-12-31",
-  "note": "Pagina Batterie pronta per la lettura dalla Guardia (si attiva quando l'antifurto è collegato).",
-  "note_en": "Batteries page ready for readings from the Guard (active once the anti-theft is connected).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.79.apk"
+  "note": "«Abbina i sensori» di batterie e gomme si trova ora nelle Impostazioni, nel pannello di ciascuno.",
+  "note_en": "“Pair the sensors” for batteries and tyres is now in Settings, in each one's panel.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.80.apk"
 }
