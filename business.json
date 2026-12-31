@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "0.1.75",
+  "versionCode": 77,
+  "versionName": "0.1.76",
   "data": "2026-12-31",
-  "note": "La sirena parte solo con un allarme vero. «Spegni la sirena» ora spegne tutto, anche dalla notifica o con i tasti del volume.",
-  "note_en": "The siren only starts with a real alarm. «Turn off the siren» now stops everything, also from the notification or with the volume keys.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.75.apk"
+  "note": "Il riquadro Bussola nella Home si accende da solo poco dopo il collegamento del sensore, senza aprire la pagina. Le batterie si trovano più in fretta.",
+  "note_en": "The Compass tile on the Home lights up by itself shortly after the sensor connects, without opening the page. Batteries are found faster.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.76.apk"
 }
