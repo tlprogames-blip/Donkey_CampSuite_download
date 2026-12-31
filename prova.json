@@ -1,8 +1,8 @@
 {
-  "versionCode": 181,
-  "versionName": "1.4.89",
+  "versionCode": 182,
+  "versionName": "1.4.90",
   "data": "2026-12-31",
-  "note": "Batterie: storico completo su telefono e Ottocast; lontano dai sensori si vede l'ultimo valore letto, con data e ora.",
-  "note_en": "Batteries: complete history on phone and Ottocast; away from the sensors you see the last value read, with date and time.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.89.apk"
+  "note": "Batterie: scollegando un sensore lo storico non si cancella più e servono due tocchi; storico completo su telefono e Ottocast, ultimo valore letto con data e ora.",
+  "note_en": "Batteries: unpairing a sensor no longer deletes its history and takes two taps; complete history on phone and Ottocast, last value read with date and time.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.90.apk"
 }
