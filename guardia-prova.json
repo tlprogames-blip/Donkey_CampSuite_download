@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.0.21",
+  "versionCode": 55,
+  "versionName": "1.0.22",
   "data": "2026-12-31",
-  "note": "Si collega ai sensori delle batterie e manda i valori al cellulare: su richiesta e, solo se si è inserita da sola, ogni 6 ore. Serve CampSuite 1.4.91.",
-  "note_en": "Connects to the battery sensors and sends the values to your phone: on request and, only when it armed itself, every 6 hours. Needs CampSuite 1.4.91.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.21.apk"
+  "note": "I comandi mandati mentre dorme si sommano: prima l’ultimo cancellava quello di prima. Serve CampSuite 1.4.94.",
+  "note_en": "Commands sent while it sleeps add up: before, the last one deleted the previous one. Needs CampSuite 1.4.94.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.22.apk"
 }

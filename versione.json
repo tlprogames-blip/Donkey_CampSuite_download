@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "1.4.93",
+  "versionCode": 186,
+  "versionName": "1.4.94",
   "data": "2026-12-31",
-  "note": "Gomme: in Impostazioni «Abbina i sensori» apre una pagina con tutte le ruote, ne tocchi una e abbini solo quella, scrivendo se vuoi la pressione desiderata. Dalla pagina Gomme, toccando una ruota vedi il grafico delle ultime 24 ore.",
-  "note_en": "Tyres: in Settings «Pair the sensors» opens a page with all the wheels; tap one and pair only that one, with your desired pressure if you want. On the Tyres page, tap a wheel for its chart of the last 24 hours.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.93.apk"
+  "note": "Mentre la Guardia dorme, i minuti sullo scudetto sono verdi se era disinserita e rossi se era inserita. Nella pagina Guardia c’è l’elenco dei comandi che non ha ancora letto, e puoi annullarli. Serve la D-Guard 1.0.22.",
+  "note_en": "While the Guard sleeps, the minutes on the shield are green if it was disarmed and red if it was armed. The Guard page lists the commands it has not read yet, and you can cancel them. Needs D-Guard 1.0.22.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.94.apk"
 }
