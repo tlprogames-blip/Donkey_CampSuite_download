@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "0.1.80",
+  "versionCode": 82,
+  "versionName": "0.1.81",
   "data": "2026-12-31",
-  "note": "«Abbina i sensori» di batterie e gomme si trova ora nelle Impostazioni, nel pannello di ciascuno.",
-  "note_en": "“Pair the sensors” for batteries and tyres is now in Settings, in each one's panel.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.80.apk"
+  "note": "Gomme: in Impostazioni «Abbina i sensori» apre una pagina con tutte le ruote, ne tocchi una e abbini solo quella, scrivendo se vuoi la pressione desiderata. Dalla pagina Gomme, toccando una ruota vedi il grafico delle ultime 24 ore.",
+  "note_en": "Tyres: in Settings «Pair the sensors» opens a page with all the wheels; tap one and pair only that one, with your desired pressure if you want. On the Tyres page, tap a wheel for its chart of the last 24 hours.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.81.apk"
 }
