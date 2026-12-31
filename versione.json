@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "1.4.90",
+  "versionCode": 183,
+  "versionName": "1.4.91",
   "data": "2026-12-31",
-  "note": "Batterie: scollegando un sensore lo storico non si cancella più e servono due tocchi; storico completo su telefono e Ottocast, ultimo valore letto con data e ora.",
-  "note_en": "Batteries: unpairing a sensor no longer deletes its history and takes two taps; complete history on phone and Ottocast, last value read with date and time.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.90.apk"
+  "note": "La Guardia legge le batterie: tasto «Leggi dalla Guardia» nella pagina Batterie e, solo se si è inserita da sola, una lettura ogni 6 ore. Serve D-Guard 1.0.21.",
+  "note_en": "The Guard reads the batteries: «Read from the Guard» button on the Batteries page and, only when it armed itself, one reading every 6 hours. Needs D-Guard 1.0.21.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.91.apk"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "1.0.20",
+  "versionCode": 54,
+  "versionName": "1.0.21",
   "data": "2026-12-31",
-  "note": "Tolto il freeze manda un avviso normale («La Guardia è sveglia») e non fa più partire la sirena sul cellulare.",
-  "note_en": "When the freeze ends it sends a normal notice («The Guard is awake») and no longer sets off the siren on your phone.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.20.apk"
+  "note": "Si collega ai sensori delle batterie e manda i valori al cellulare: su richiesta e, solo se si è inserita da sola, ogni 6 ore. Serve CampSuite 1.4.91.",
+  "note_en": "Connects to the battery sensors and sends the values to your phone: on request and, only when it armed itself, every 6 hours. Needs CampSuite 1.4.91.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.21.apk"
 }

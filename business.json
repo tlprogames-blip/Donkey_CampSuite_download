@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "0.1.78",
+  "versionCode": 80,
+  "versionName": "0.1.79",
   "data": "2026-12-31",
-  "note": "Batterie: scollegando un sensore lo storico non si cancella più e servono due tocchi; storico completo su telefono e Ottocast, ultimo valore letto con data e ora.",
-  "note_en": "Batteries: unpairing a sensor no longer deletes its history and takes two taps; complete history on phone and Ottocast, last value read with date and time.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.78.apk"
+  "note": "Pagina Batterie pronta per la lettura dalla Guardia (si attiva quando l'antifurto è collegato).",
+  "note_en": "Batteries page ready for readings from the Guard (active once the anti-theft is connected).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.79.apk"
 }
