@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Donkey CampSuite</title>
+<meta name="claude:search" content="Sito promozionale di Donkey CampSuite, app Android per camper: livella, batterie, gomme, inclinometro, quadro strumenti, aree di sosta. Pagina illustrata con un asinello, una livella da provare con due cursori, schermate dell'app, demo, chiave e domande frequenti. Landing page, vetrina, homepage.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="L'app Android per chi viaggia in camper: ti dice quale ruota alzare, legge le batterie, trova le aree di sosta e tiene gli strumenti sul cruscotto.">
+<!-- SITO DI PROVA: i motori di ricerca non lo mostrano. Togliere questa riga il giorno del lancio. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6cc3f7">
+<meta property="og:title" content="Donkey CampSuite">
+<meta property="og:description" content="L'app Android per chi viaggia in camper.">
+<meta property="og:image" content="https://tlprogames-blip.github.io/Donkey_CampSuite_download/img/anteprima.jpg">
+<link rel="icon" href="img/icona.png">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header class="band top">
+  <a class="marchio" href="#inizio"><img src="img/icona.png" alt="" width="44" height="44">Donkey CampSuite</a>
+  <nav aria-label="Sezioni"><a href="#livella">Livella</a><a href="#funzioni">Funzioni</a><a href="#sensori">Sensori</a><a href="#domande">Domande</a></nav>
+  <a class="btn scuro" href="#scarica">Scarica la demo</a>
+</header>
+
+<main>
+<section class="band eroe" id="inizio">
+  <div class="testo">
+    <h1>Parcheggi, guardi l’asinello, dormi in piano.</h1>
+    <p>Donkey CampSuite è l’app Android per il camper. Ti dice quale ruota alzare, controlla le batterie, trova l’area di sosta più vicina e mette gli strumenti sul cruscotto.</p>
+    <p class="azioni"><a class="btn scuro" href="#scarica">Scarica la demo</a><a class="btn chiaro" href="#livella">Prova la livella qui</a></p>
+    <p class="nota">Per telefoni, tablet e autoradio con Android 7 o successivo. In italiano, inglese, tedesco e francese.</p>
+  </div>
+  <div class="figura">
+    <img class="logo" src="img/logo.webp" width="900" height="900" alt="Un asinello con gli occhiali da sole alza il pollice davanti a un camper bianco, tra le colline">
+    <img class="tel" src="img/home.webp" width="540" height="1080" alt="La pagina iniziale dell’app, con Livella, Gomme, Inclinometro, Quadro, Bussola e Batterie">
+  </div>
+</section>
+
+<section class="band prova" id="livella">
+  <div class="testo">
+    <h2>Il camper pende. Quale ruota alzi?</h2>
+    <p>Muovi i due cursori come se il terreno fosse storto: i centimetri accanto alle ruote dicono quanto manca per essere in piano. Nell’app lo fanno i sensori del telefono, mentre sali sui cunei.</p>
+    <label for="lato">Di lato <output id="latoV" for="lato"></output></label>
+    <input id="lato" type="range" min="-5" max="5" step="0.5" value="2">
+    <label for="lungo">Avanti e indietro <output id="lungoV" for="lungo"></output></label>
+    <input id="lungo" type="range" min="-5" max="5" step="0.5" value="-1">
+    <p id="esito" role="status"></p>
+    <button class="btn scuro" type="button" id="piano">Mettilo in piano</button>
+    <p class="nota">Esempio con ruote distanti 1,8 m di lato e 3,5 m in lunghezza. Nell’app metti le misure del tuo camper.</p>
+  </div>
+  <svg id="camper" viewBox="0 0 400 470" role="img" aria-label="Il camper visto dall’alto, con i centimetri da alzare per ogni ruota">
+    <g id="ruote"></g>
+    <path d="M140 96q0-62 60-62t60 62v30H140z" fill="#fff" stroke="#14233f" stroke-width="6"/>
+    <path d="M156 86q3-34 44-34t44 34q-44-12-88 0z" fill="#6cc3f7" stroke="#14233f" stroke-width="4"/>
+    <rect x="126" y="122" width="148" height="316" rx="18" fill="#fff" stroke="#14233f" stroke-width="6"/>
+    <path d="M252 126h6a13 13 0 0 1 13 14v280a13 13 0 0 1-13 14h-6z" fill="#dbe6ee"/>
+    <rect x="160" y="140" width="66" height="34" rx="6" fill="#6cc3f7" stroke="#14233f" stroke-width="4"/>
+    <rect x="160" y="378" width="80" height="42" rx="4" fill="#21407a" stroke="#14233f" stroke-width="4"/>
+    <path d="M186 380v38M213 380v38M162 399h76" stroke="#6cc3f7" stroke-width="2"/>
+    <circle cx="200" cy="275" r="62" fill="#9fdc2c" stroke="#14233f" stroke-width="6"/>
+    <path d="M200 216v118M141 275h118" stroke="#14233f" stroke-width="2" opacity=".45"/>
+    <circle cx="200" cy="275" r="20" fill="none" stroke="#14233f" stroke-width="3"/>
+    <circle id="bolla" cx="200" cy="275" r="16" fill="#fbffe6" stroke="#14233f" stroke-width="3"/>
+  </svg>
+</section>
+
+<section class="band funzioni" id="funzioni">
+  <h2>Tutto quello che guardi prima, durante e dopo il viaggio</h2>
+  <div class="scorri" id="schermi" tabindex="0" role="group" aria-label="Schermate dell’app">
+    <figure><img src="img/livella.webp" width="540" height="1080" loading="lazy" alt="Livella: solleva una ruota, posteriore destra, 4 gradini"><figcaption><b>Livella</b>Quale ruota alzare e di quanto, con uno, due o tre cunei.</figcaption></figure>
+    <figure><img src="img/batterie.webp" width="540" height="1080" loading="lazy" alt="Batterie: motore a 12,58 volt e servizi a 12,38 volt"><figcaption><b>Batterie</b>Motore e servizi: volt, carica e andamento. Ti avvisa se l’alternatore non carica.</figcaption></figure>
+    <figure><img src="img/quadro.webp" width="540" height="1080" loading="lazy" alt="Quadro: 36 chilometri orari, autovelox a 300 metri con limite 50"><figcaption><b>Quadro strumenti</b>Velocità e chilometri dal GPS, con avvisi per autovelox e tutor dove la legge li consente.</figcaption></figure>
+    <figure><img src="img/soste.webp" width="540" height="1080" loading="lazy" alt="Aree di sosta: mappa della costa e lista con distanze e servizi"><figcaption><b>Aree di sosta</b>Le più vicine sulla mappa, con servizi e telefono quando ci sono. Poi parti con il tuo navigatore.</figcaption></figure>
+    <figure><img src="img/inclinometro.webp" width="540" height="1080" loading="lazy" alt="Inclinometro: 5 gradi di lato e 4 in salita"><figcaption><b>Inclinometro</b>Quanto pende il camper di lato e in salita, mentre guidi.</figcaption></figure>
+    <figure><img src="img/sole.webp" width="540" height="1080" loading="lazy" alt="Bussola: il sole sarà a ovest dalle 16 alle 19"><figcaption><b>Bussola e sole</b>Dove sarà il sole nel pomeriggio, per scegliere da che parte stare all’ombra.</figcaption></figure>
+    <figure><img src="img/partenza.webp" width="540" height="1080" loading="lazy" alt="Lista di partenza: gas chiuso, gradino rientrato, oblò chiusi"><figcaption><b>Partenza e diario</b>La lista delle cose da controllare e le scadenze del mezzo, per data o per chilometri.</figcaption></figure>
+    <figure><img src="img/gomme.webp" width="540" height="1080" loading="lazy" alt="Gomme: pressione e temperatura delle sei ruote"><figcaption><b>Gomme <i>in prova</i></b>Pressione e temperatura di ogni ruota. Stiamo ancora provando i sensori.</figcaption></figure>
+  </div>
+  <div class="frecce"><button type="button" id="prima" aria-label="Schermate precedenti">←</button><button type="button" id="dopo" aria-label="Schermate successive">→</button><span class="nota">Schermate vere dell’app, con dati di esempio.</span></div>
+  <p class="anche">Ci sono anche meteo, radio online, timer e sveglie. Sopra i 40 km/h l’app si blocca da sola: in viaggio si guarda la strada.</p>
+</section>
+
+<section class="band sensori" id="sensori">
+  <h2>Parti con il telefono. I sensori li aggiungi se vuoi.</h2>
+  <dl>
+    <div><dt>Solo il telefono</dt><dd>Livella, inclinometro, bussola, quadro, aree di sosta, meteo, radio e lista di partenza.</dd></div>
+    <div><dt>Sensore livella</dt><dd>WitMotion WT9011DCL: resta fissato al camper, così il telefono lo tieni in mano.</dd></div>
+    <div><dt>Sensore batteria</dt><dd>BK300 su ogni batteria. La lettura del Victron SmartShunt è in prova.</dd></div>
+    <div><dt>Antifurto D-Guard</dt><dd>In arrivo: un vecchio telefono nascosto nel camper che ti avvisa se qualcuno lo muove.</dd></div>
+  </dl>
+  <p class="nota">I sensori si comprano a parte e si collegano con il Bluetooth.</p>
+</section>
+
+<section class="band scarica" id="scarica">
+  <h2>Prima la provi, poi decidi</h2>
+  <div class="due">
+    <article>
+      <h3>Demo</h3>
+      <p>La installi sul tuo telefono e vedi se fa per te. Serve Android 7 o successivo.</p>
+      <p><a class="btn scuro" id="demo" aria-disabled="true">Demo in preparazione</a></p>
+      <ol><li>Scarica il file sul telefono e aprilo.</li><li>Android chiede di consentire l’installazione da questa fonte: consenti.</li><li>Apri Donkey CampSuite e segui l’asinello.</li></ol>
+    </article>
+    <article>
+      <h3>Versione completa</h3>
+      <p>Si sblocca con una chiave personale, che vale per un solo dispositivo.</p>
+      <p><a class="btn scuro" id="chiave" aria-disabled="true">Chiavi non ancora in vendita</a></p>
+      <ol><li>Chiedi la chiave da questa pagina.</li><li>Scrivila nell’app alla prima apertura, con internet acceso.</li><li>Da lì in poi l’app non te la chiede più.</li></ol>
+    </article>
+  </div>
+</section>
+
+<section class="band domande" id="domande">
+  <h2>Domande</h2>
+  <details open><summary>Funziona su iPhone?</summary><p>No, per ora solo su Android.</p></details>
+  <details><summary>Serve internet?</summary><p>Livella, inclinometro e sensori Bluetooth funzionano senza. Internet serve per mappe, meteo, radio e per attivare la chiave.</p></details>
+  <details><summary>Posso usarla sull’autoradio?</summary><p>Sì, se l’autoradio o il box multimediale ha Android e permette di installare app. Non funziona dentro Android Auto.</p></details>
+  <details><summary>Se cambio telefono, la chiave vale ancora?</summary><p>La chiave è legata al dispositivo su cui la usi la prima volta. Se reinstalli l’app sullo stesso dispositivo continua a funzionare.</p></details>
+  <details><summary>Gli avvisi degli autovelox ci sono dappertutto?</summary><p>No. Dove la legge li vieta, come in Germania e Svizzera, sono spenti. I dati vengono da OpenStreetMap e possono mancare delle postazioni: valgono sempre i cartelli.</p></details>
+</section>
+</main>
+
+<footer class="band">
+  <p><b>Donkey CampSuite</b></p>
+  <p>Sito di prova, non ancora aperto al pubblico. Questa pagina non usa cookie e non raccoglie dati.</p>
+  <p>Mappa nella schermata: OpenFreeMap, © OpenMapTiles, dati © OpenStreetMap contributors.</p>
+</footer>
+<script src="sito.js"></script>
+</body>
+</html>
