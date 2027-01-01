@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "1.4.96",
+  "versionCode": 189,
+  "versionName": "1.4.97",
   "data": "2027-01-01",
-  "note": "Storico batterie: si prova a scaricare senza fermare la registrazione del sensore, così resta per telefono e Ottocast. Storico › Ultime letture e avvisi. Gomme ascoltate su tutte le pagine anche con la livella collegata; batterie ogni minuto in marcia.",
-  "note_en": "Battery history: the app tries to download without stopping the sensor's recording, so it stays available to phone and car box. History › Latest readings and alerts. Tyres are monitored on every page even with the level sensor connected; batteries every minute while driving.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.96.apk"
+  "note": "Gomme: puoi abbinare i sensori scrivendo il codice sotto il QR, anche se non sono ancora montati; i pulsanti dell’elenco non perdono più il tocco; «Mostra tutti i Bluetooth vicini».",
+  "note_en": "Tyres: you can pair the sensors by typing the code under the QR, even before fitting them; the list buttons no longer lose your tap; “Show all nearby Bluetooth devices”.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.97.apk"
 }
