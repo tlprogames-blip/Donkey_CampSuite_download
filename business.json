@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "0.1.82",
+  "versionCode": 84,
+  "versionName": "0.1.83",
   "data": "2027-01-01",
-  "note": "Batterie: corretto il falso allarme rosso in viaggio. Con il motore acceso è arancione da 15 V e rosso da 15,5 V; in carica scrive «In carica · prima era al …%». Un calo breve all’avviamento non fa più scattare l’allarme.",
-  "note_en": "Batteries: fixed the false red alarm while driving. With the engine on it is orange from 15 V and red from 15.5 V; while charging it says «Charging · it was …% before». A short drop at engine start no longer triggers the alarm.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.82.apk"
+  "note": "Storico batterie: si prova a scaricare senza fermare la registrazione del sensore, così resta per telefono e Ottocast. Storico › Ultime letture e avvisi. Gomme ascoltate su tutte le pagine anche con la livella collegata; batterie ogni minuto in marcia.",
+  "note_en": "Battery history: the app tries to download without stopping the sensor's recording, so it stays available to phone and car box. History › Latest readings and alerts. Tyres are monitored on every page even with the level sensor connected; batteries every minute while driving.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.83.apk"
 }
