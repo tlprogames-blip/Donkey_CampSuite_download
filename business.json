@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "0.1.81",
-  "data": "2026-12-31",
-  "note": "Gomme: in Impostazioni «Abbina i sensori» apre una pagina con tutte le ruote, ne tocchi una e abbini solo quella, scrivendo se vuoi la pressione desiderata. Dalla pagina Gomme, toccando una ruota vedi il grafico delle ultime 24 ore.",
-  "note_en": "Tyres: in Settings «Pair the sensors» opens a page with all the wheels; tap one and pair only that one, with your desired pressure if you want. On the Tyres page, tap a wheel for its chart of the last 24 hours.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.81.apk"
+  "versionCode": 83,
+  "versionName": "0.1.82",
+  "data": "2027-01-01",
+  "note": "Batterie: corretto il falso allarme rosso in viaggio. Con il motore acceso è arancione da 15 V e rosso da 15,5 V; in carica scrive «In carica · prima era al …%». Un calo breve all’avviamento non fa più scattare l’allarme.",
+  "note_en": "Batteries: fixed the false red alarm while driving. With the engine on it is orange from 15 V and red from 15.5 V; while charging it says «Charging · it was …% before». A short drop at engine start no longer triggers the alarm.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.82.apk"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 186,
-  "versionName": "1.4.94",
-  "data": "2026-12-31",
-  "note": "Mentre la Guardia dorme, i minuti sullo scudetto sono verdi se era disinserita e rossi se era inserita. Nella pagina Guardia c’è l’elenco dei comandi che non ha ancora letto, e puoi annullarli. Serve la D-Guard 1.0.22.",
-  "note_en": "While the Guard sleeps, the minutes on the shield are green if it was disarmed and red if it was armed. The Guard page lists the commands it has not read yet, and you can cancel them. Needs D-Guard 1.0.22.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.94.apk"
+  "versionCode": 187,
+  "versionName": "1.4.95",
+  "data": "2027-01-01",
+  "note": "Batterie: corretto il falso allarme rosso in viaggio. Con il motore acceso è arancione da 15 V e rosso da 15,5 V; in carica scrive «In carica · prima era al …%». Un calo breve all’avviamento non fa più scattare l’allarme.",
+  "note_en": "Batteries: fixed the false red alarm while driving. With the engine on it is orange from 15 V and red from 15.5 V; while charging it says «Charging · it was …% before». A short drop at engine start no longer triggers the alarm.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.95.apk"
 }
