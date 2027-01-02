@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "0.1.87",
+  "versionCode": 89,
+  "versionName": "0.1.88",
   "data": "2027-01-02",
-  "note": "Batterie: anche i grafici e lo Storico hanno i colori della carica (verde, giallo, rosso, azzurro mentre si carica).",
-  "note_en": "Batteries: charts and History now use the charge colours too (green, yellow, red, light blue while charging).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.87.apk"
+  "note": "Gomme: i sensori TIREKING ora si leggono davvero (pressione, temperatura, batteria). Quelli già abbinati con il codice si riconoscono da soli.",
+  "note_en": "Tyres: TIREKING sensors are now really read (pressure, temperature, battery). Those already paired by code are recognised by themselves.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.88.apk"
 }

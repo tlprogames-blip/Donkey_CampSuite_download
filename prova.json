@@ -1,8 +1,8 @@
 {
-  "versionCode": 193,
-  "versionName": "1.4.101",
+  "versionCode": 194,
+  "versionName": "1.4.102",
   "data": "2027-01-02",
-  "note": "La pagina Guardia spiega il freeze automatico di notte (con D-Guard 1.0.23).",
-  "note_en": "The Guard page explains the automatic night freeze (with D-Guard 1.0.23).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.101.apk"
+  "note": "Gomme: i sensori TIREKING ora si leggono davvero (pressione, temperatura, batteria). Quelli già abbinati con il codice si riconoscono da soli.",
+  "note_en": "Tyres: TIREKING sensors are now really read (pressure, temperature, battery). Those already paired by code are recognised by themselves.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.102.apk"
 }
