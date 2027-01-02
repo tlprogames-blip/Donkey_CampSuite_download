@@ -1,0 +1,76 @@
+@font-face{font-family:Lilita;src:url(font/lilita.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(font/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--cielo:#6cc3f7;--giallo:#ffd21f;--blu:#14233f;--legno:#9c4a17}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--cielo);color:var(--blu);color-scheme:light;font:500 17px/1.55 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip}
+img,svg{max-width:100%;height:auto;display:block}
+h1,h2,h3,.marchio{font-family:Lilita,"Arial Rounded MT Bold",Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px);margin:0 0 18px}
+h2{font-size:clamp(30px,4vw,46px);margin:0 0 20px;max-width:22ch}
+h3{font-size:30px;margin:0 0 8px}
+p{margin:0 0 16px;max-width:62ch}
+a{color:inherit}
+.nota{font-size:15px;margin:0}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px,calc((100vw - 1200px)/2))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:3px solid var(--blu);border-radius:14px;font:800 17px/1.2 Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.scuro{background:var(--blu);color:#fff}
+.chiaro{background:#fff;color:var(--blu)}
+.btn:hover{translate:0 -2px}
+.btn[aria-disabled=true]{background:#fff;color:var(--blu);border-style:dashed;cursor:default;translate:none}
+:focus-visible{outline:4px solid #d4147a;outline-offset:3px}
+
+.top{display:flex;align-items:center;gap:20px;padding-block:14px}
+.marchio{display:flex;align-items:center;gap:10px;font-size:23px;text-decoration:none;margin-right:auto}
+.marchio img{border-radius:10px}
+nav{display:flex;gap:6px}
+nav a{padding:12px 10px;font-weight:800;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.eroe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center;padding-top:24px;padding-bottom:clamp(64px,8vw,110px)}
+.eroe p{font-size:19px}.eroe .nota{font-size:15px}
+.azioni{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.figura{position:relative;padding-right:22%}
+.logo{width:100%;border-radius:17%}
+.tel{position:absolute;right:0;bottom:-8%;width:29%;border:6px solid var(--blu);border-radius:24px;background:var(--blu)}
+
+.prova{background:var(--giallo);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);align-items:center}
+.prova svg{width:min(100%,470px);margin-inline:auto}
+label{display:flex;justify-content:space-between;font-weight:800;margin-top:14px}
+output{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--blu);cursor:pointer}
+#esito{font:400 25px/1.2 Lilita,sans-serif;min-height:2.4em;margin:14px 0 12px}
+.prova .nota{margin-top:16px}
+#ruote text{font:400 30px Lilita,sans-serif;fill:var(--blu)}
+
+.funzioni{background:#fff}
+.scorri{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 20px;margin-inline:-4px}
+figure{flex:0 0 250px;margin:0;scroll-snap-align:start}
+figure img{width:100%;border:6px solid var(--blu);border-radius:26px;background:var(--blu)}
+figcaption{padding-top:14px;font-size:16px;line-height:1.4}
+figcaption b{display:block;font:400 23px/1.2 Lilita,sans-serif;margin-bottom:4px}
+i{font:800 13px Nunito,sans-serif;background:var(--giallo);border-radius:6px;padding:3px 7px;vertical-align:3px}
+.frecce{display:flex;align-items:center;gap:10px;margin:8px 0 28px}
+.frecce button{width:48px;height:48px;flex:none;border:3px solid var(--blu);border-radius:12px;background:#fff;color:var(--blu);font:800 20px Nunito,sans-serif;cursor:pointer}
+.anche{font-size:19px;margin:0}
+
+.sensori{background:var(--legno);color:#fff}
+dl{margin:0 0 24px;border-top:3px solid #ffffff59}
+dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:4px 32px;padding:18px 0;border-bottom:3px solid #ffffff59}
+dt{font:400 25px/1.15 Lilita,sans-serif;color:var(--giallo)}
+dd{margin:0;font-size:18px}
+
+.scarica{background:var(--giallo)}
+.due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+article{background:#fff;border:4px solid var(--blu);border-radius:24px;padding:clamp(20px,3vw,34px)}
+ol{margin:20px 0 0;padding-left:1.3em}li{margin-bottom:6px}li::marker{font-weight:800}
+
+.domande{background:#fff}
+details{border-bottom:3px solid var(--blu);max-width:860px}
+summary{padding:16px 0;font-weight:800;font-size:19px;cursor:pointer}
+footer{background:var(--blu);color:#fff;font-size:15px}footer p{max-width:none;margin:0 0 6px}
+
+@media(max-width:860px){nav{display:none}.eroe,.prova{grid-template-columns:minmax(0,1fr)}.figura{max-width:520px;margin-inline:auto}}
+@media(max-width:620px){.due,dl div{grid-template-columns:minmax(0,1fr)}.top .btn{padding:8px 14px;min-height:44px;font-size:15px}.marchio{font-size:19px;gap:8px}.azioni .btn{flex:1 1 100%}figure{flex-basis:72%}}
+@media(max-width:400px){.marchio img{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{translate:none}}

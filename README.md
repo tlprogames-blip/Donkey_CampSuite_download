@@ -27,3 +27,7 @@ Ogni file: `versionCode` (numero che cresce sempre), `versionName`, `data`, `not
 Le app scaricano solo da questa repo e installano solo un file più nuovo di quello che hanno.
 
 I file con `PROVA` nel nome sono versioni di prova: provate solo in parte, possono avere difetti.
+
+## Sito di prova
+
+La cartella [docs](docs) è il sito promozionale (GitHub Pages). Per accendere i pulsanti «Scarica la demo» e «Chiedi la chiave» si scrivono i due indirizzi in cima a `docs/sito.js`. Il giorno del lancio si toglie la riga `noindex` da `docs/index.html`.
