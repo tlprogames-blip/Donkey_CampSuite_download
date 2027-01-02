@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "0.1.85",
-  "data": "2027-01-01",
-  "note": "Batterie: nuovo sensore Victron SmartShunt (volt, ampere, carica e Ah misurati), foto dei sensori e istruzioni nell’abbinamento, via l’icona beta. «Sensore» ora si chiama «Sensore livella».",
-  "note_en": "Batteries: new Victron SmartShunt sensor (measured volts, amps, charge and Ah), sensor photos and instructions when pairing, no more beta icon. “Sensor” is now “Level sensor”.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.85.apk"
+  "versionCode": 87,
+  "versionName": "0.1.86",
+  "data": "2027-01-02",
+  "note": "Batterie, colori nuovi: verde da 12,5 V, giallo «Da ricaricare» fino a 12,2 V, rosso «Scarica» sotto (litio 13,1 e 12,8 V), azzurro mentre carica, anche sul riquadro della Home. Consiglio per riconoscere i BK300.",
+  "note_en": "Batteries, new colours: green from 12.5 V, yellow “Recharge it” down to 12.2 V, red “Flat” below (lithium 13.1 and 12.8 V), light blue while charging, also on the Home tile. Tip to recognise the BK300 sensors.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.86.apk"
 }
