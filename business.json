@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "0.1.86",
+  "versionCode": 88,
+  "versionName": "0.1.87",
   "data": "2027-01-02",
-  "note": "Batterie, colori nuovi: verde da 12,5 V, giallo «Da ricaricare» fino a 12,2 V, rosso «Scarica» sotto (litio 13,1 e 12,8 V), azzurro mentre carica, anche sul riquadro della Home. Consiglio per riconoscere i BK300.",
-  "note_en": "Batteries, new colours: green from 12.5 V, yellow “Recharge it” down to 12.2 V, red “Flat” below (lithium 13.1 and 12.8 V), light blue while charging, also on the Home tile. Tip to recognise the BK300 sensors.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.86.apk"
+  "note": "Batterie: anche i grafici e lo Storico hanno i colori della carica (verde, giallo, rosso, azzurro mentre si carica).",
+  "note_en": "Batteries: charts and History now use the charge colours too (green, yellow, red, light blue while charging).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.87.apk"
 }
