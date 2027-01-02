@@ -1,8 +1,8 @@
 {
-  "versionCode": 194,
-  "versionName": "1.4.102",
+  "versionCode": 195,
+  "versionName": "1.4.103",
   "data": "2027-01-02",
-  "note": "Gomme: i sensori TIREKING ora si leggono davvero (pressione, temperatura, batteria). Quelli già abbinati con il codice si riconoscono da soli.",
-  "note_en": "Tyres: TIREKING sensors are now really read (pressure, temperature, battery). Those already paired by code are recognised by themselves.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.102.apk"
+  "note": "Gomme: «Leggi dalla Guardia» anche da lontano (con D-Guard 1.0.24), e ultimo valore letto con data e ora.",
+  "note_en": "Tyres: «Read from the Guard» from afar too (with D-Guard 1.0.24), and the last value read with date and time.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.103.apk"
 }

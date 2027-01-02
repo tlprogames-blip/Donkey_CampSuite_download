@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.0.23",
+  "versionCode": 57,
+  "versionName": "1.0.24",
   "data": "2027-01-02",
-  "note": "Freeze automatico dalle 23 alle 7, se il cellulare è vicino e l’allarme è disinserito. Serve il root; si accende qui, nelle Impostazioni.",
-  "note_en": "Automatic freeze from 23:00 to 7:00, if the phone is near and the alarm is off. Needs root; turn it on here, in Settings.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.23.apk"
+  "note": "La Guardia ascolta i sensori delle gomme: a richiesta da CampSuite, o da sola ogni 6 ore se inserita in automatico.",
+  "note_en": "The Guard listens to the tyre sensors: on request from CampSuite, or by itself every 6 hours if armed automatically.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.24.apk"
 }

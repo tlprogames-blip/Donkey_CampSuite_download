@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "0.1.88",
+  "versionCode": 90,
+  "versionName": "0.1.89",
   "data": "2027-01-02",
-  "note": "Gomme: i sensori TIREKING ora si leggono davvero (pressione, temperatura, batteria). Quelli già abbinati con il codice si riconoscono da soli.",
-  "note_en": "Tyres: TIREKING sensors are now really read (pressure, temperature, battery). Those already paired by code are recognised by themselves.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.88.apk"
+  "note": "Gomme: lontano dal veicolo si vede l’ultimo valore letto con data e ora.",
+  "note_en": "Tyres: away from the vehicle the last value read is shown with date and time.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/CampSuiteBusiness-0.1.89.apk"
 }
