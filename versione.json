@@ -1,8 +1,8 @@
 {
-  "versionCode": 192,
-  "versionName": "1.4.100",
+  "versionCode": 193,
+  "versionName": "1.4.101",
   "data": "2027-01-02",
-  "note": "Batterie: anche i grafici e lo Storico hanno i colori della carica (verde, giallo, rosso, azzurro mentre si carica).",
-  "note_en": "Batteries: charts and History now use the charge colours too (green, yellow, red, light blue while charging).",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.100.apk"
+  "note": "La pagina Guardia spiega il freeze automatico di notte (con D-Guard 1.0.23).",
+  "note_en": "The Guard page explains the automatic night freeze (with D-Guard 1.0.23).",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/DonkeyCampSuite-PROVA-1.4.101.apk"
 }

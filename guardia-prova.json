@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.0.22",
-  "data": "2026-12-31",
-  "note": "I comandi mandati mentre dorme si sommano: prima l’ultimo cancellava quello di prima. Serve CampSuite 1.4.94.",
-  "note_en": "Commands sent while it sleeps add up: before, the last one deleted the previous one. Needs CampSuite 1.4.94.",
-  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.22.apk"
+  "versionCode": 56,
+  "versionName": "1.0.23",
+  "data": "2027-01-02",
+  "note": "Freeze automatico dalle 23 alle 7, se il cellulare è vicino e l’allarme è disinserito. Serve il root; si accende qui, nelle Impostazioni.",
+  "note_en": "Automatic freeze from 23:00 to 7:00, if the phone is near and the alarm is off. Needs root; turn it on here, in Settings.",
+  "apk": "https://raw.githubusercontent.com/tlprogames-blip/Donkey_CampSuite_download/main/apk/D-Guard-PROVA-1.0.23.apk"
 }
